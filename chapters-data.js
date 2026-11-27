@@ -1017,21 +1017,18 @@ const DRIVE = {
     },
     "10": {
       "12.1 ETHICS&INTEGRITY": {
-        "part 1": "1p1D7LV8eqUGymR3WqjRCDEGSo2WDREg5",
-        "part 2": "1zsiY6D28oW_v9B2u7jiQNd3ZUnc5BFi9"
+        "All": "1p1D7LV8eqUGymR3WqjRCDEGSo2WDREg5"
       },
       "12.2 NEC ACT": {
         "part 1": "1sJyBUquLArs7MQboAc_Paab_qQm9AI-5",
-        "part 2": "1egmE0i3mLZ1kn7KqkOBlxHUWe8oxJrOn",
-        "part 3": "1qii5YZphVYRC0GRiFv0p87zKyPwNcjHq"
+        "part 2": "1egmE0i3mLZ1kn7KqkOBlxHUWe8oxJrOn"
       },
       "12.3 CLIENT&CONTRACTOR REL": {
         "All": "1xNlCt6LVPyiTZI6wHmAPjFw1v-TwFnvc"
       },
       "12.4 PUBLIC PROCUREMENT": {
         "part 1": "1Wo55grBxctJc2TbNi5KWbGg58QlZ8kB5",
-        "part 2": "1amK-0DE4dbkf3Qa5duWLb7t2oXoxciBM",
-        "part 3": "1Mfa99wJI7XW40c61MFEbKjoOKrIJDiah"
+        "part 2": "1amK-0DE4dbkf3Qa5duWLb7t2oXoxciBM"
       },
       "12.5 NBC": {
         "All": "1nbC_l-hj6VJ3ygsf-FoWzmztGA5-MUC6"
@@ -1041,10 +1038,8 @@ const DRIVE = {
       },
       "12.8 Original Questions": {
         "Dprasad": "16Yw0SALw-Vk1KR-7HnRZdetJFqarj7S2",
-        "RK SHRESTHA": "1TsbaxhfnQdqsR31Qc0m48q3aIO2rqHfy",
-        "RK SHRESTHA (2)": "1hTK4XCovy30ZCZ5j5AmCOcTdfQCYLsTq",
-        "RK SHRESTHA (3)": "18IwNzsTR_BTj9BivpAMp6lQXyoM-UeRs",
-        "RK SHRESTHA (4)": "1QbFcfL3H6oXCuaFlRAHCuBsMfyUgiB0i",
+        "RK SHRESTHA": "18IwNzsTR_BTj9BivpAMp6lQXyoM-UeRs",
+        "RK SHRESTHA (2)": "1QbFcfL3H6oXCuaFlRAHCuBsMfyUgiB0i",
         "SunilSah.1-60": "1j8Qy9YyM7s-1w-qfyqoDzpXia1gumgaq",
         "SunilSah.61-120": "1bzgiKA9qYcxqkYdKT0lJzvlra6XWe0oE"
       }
